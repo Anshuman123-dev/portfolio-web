@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="physics.css">
+    <link rel="stylesheet" href="team.css">
+    <link rel="stylesheet" href="footer.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="navbar-backdrop">
+        <div class="navbar-img">
+            <img src="/navbar-img.jpg" alt="">
+        </div>
+        <div class="navbar-background">
+
+        </div>
+
+    </div>
+    <div class="navbar-items">
+        <div class="navbar-links">
+            <a href="#">Archive</a>
+            <a href="#">Connect</a>
+        </div>
+        <div class="navbar-links">
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="navbar-logo">
+            <a href="#">
+                <img src="/logo.webp" alt="">
+            </a>
+        </div>
+    </div>
+    <section class="hero">
+        <h1>Hi, I'm Anshuman</h1>
+    </section>
+    <section class="about">
+        <h2>About Me</h2>
+    </section>
+
+    <!-- SPOTLIGHT SECTION WITH SVG STROKE ANIMATION -->
+    <section class="spotlight">
+        <!-- Row 1 -->
+        <div class="row">
+            <div class="img spotlight-img">
+                <img src="img_1.jpg" alt="Creative Design" />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <div class="card">
+                    <h2>Clean & Modern Approach</h2>
+                    <p>
+                        I believe in creating experiences that are both beautiful and functional. 
+                        Every project starts with understanding the core problem and crafting 
+                        solutions that feel intuitive and engaging.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="img spotlight-img">
+                    <img src="img_2.jpg" alt="Development" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="row">
+            <div class="col">
+                <div class="img spotlight-img">
+                    <img src="img_3.jpg" alt="Performance" />
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card">
+                    <h2>Built for Real Impact</h2>
+                    <p>
+                        Whether it's a landing page or a full-scale application, 
+                        I focus on performance, accessibility, and user delight. 
+                        The goal is always to create something meaningful.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="img spotlight-img">
+                <img src="img_4.jpg" alt="Innovation" />
+            </div>
+        </div>
+
+        <!-- SVG PATH - Complex flowing curve -->
+        <div class="svg-path">
+            <svg
+                viewBox="0 0 1378 2760"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                preserveAspectRatio="xMidYMin meet"
+            >
+                <path
+                    id="stroke-path"
+                    d="M689 0 
+                       C689 100 300 150 250 300 
+                       C180 500 150 550 200 700
+                       C280 920 1100 850 1150 950
+                       C1220 1080 1200 1150 1100 1250
+                       C950 1400 280 1350 200 1500
+                       C120 1650 180 1750 350 1850
+                       C580 1980 1000 1950 1150 2050
+                       C1280 2140 1200 2280 1050 2380
+                       C850 2520 550 2550 689 2760"
+                    stroke="url(#stroke-gradient)"
+                    stroke-width="160"
+                    stroke-linecap="round"
+                    fill="none"
+                />
+                <defs>
+                    <linearGradient id="stroke-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ff6b35" />
+                        <stop offset="25%" stop-color="#f7931e" />
+                        <stop offset="50%" stop-color="#ff8c42" />
+                        <stop offset="75%" stop-color="#ff5722" />
+                        <stop offset="100%" stop-color="#ff6b35" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </section>
+
+    <!-- OUTRO -->
+    <section class="outro">
+        <h1>Let's Build Something Amazing Together</h1>
+    </section>
+
+    <!-- PHYSICS SECTION - Interactive Skills -->
+    <section class="physics-footer">
+        <div class="object-container">
+            <div class="object"><p>JavaScript</p></div>
+            <div class="object"><p>React</p></div>
+            <div class="object"><p>Next.js</p></div>
+            <div class="object"><p>Node.js</p></div>
+            <div class="object"><p>TypeScript</p></div>
+            <div class="object"><p>GSAP</p></div>
+            <div class="object"><p>CSS</p></div>
+            <div class="object"><p>HTML</p></div>
+            <div class="object"><p>Git</p></div>
+            <div class="object"><p>MongoDB</p></div>
+            <div class="object"><p>Tailwind</p></div>
+            <div class="object"><p>Figma</p></div>
+        </div>
+
+        <div class="footer-content">
+            <h1>My Skills</h1>
+        </div>
+    </section>
+
+    <!-- TEAM HERO SECTION -->
+    <section class="team-hero">
+        <h1>Faces Behind the Frame</h1>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="team">
+
+        <!-- MEMBER 1 -->
+        <div class="team-member">
+            <div class="team-member-name-initial">
+                <h1>CM</h1>
+            </div>
+
+            <div class="team-member-card">
+                <div class="team-member-img">
+                    <img src="./team-member-1.png" alt="Caspian Merlow" />
+                </div>
+
+                <div class="team-member-info">
+                    <p>Creative Director 🎬</p>
+                    <h1>Caspian <span>Merlow</span></h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- MEMBER 2 -->
+        <div class="team-member">
+            <div class="team-member-name-initial">
+                <h1>AR</h1>
+            </div>
+
+            <div class="team-member-card">
+                <div class="team-member-img">
+                    <img src="./team-member-2.png" alt="Aryan Roy" />
+                </div>
+
+                <div class="team-member-info">
+                    <p>UI/UX Designer 🎨</p>
+                    <h1>Aryan <span>Roy</span></h1>
+                </div>
+            </div>
+        </div>
+
+        <!-- MEMBER 3 -->
+        <div class="team-member">
+            <div class="team-member-name-initial">
+                <h1>SP</h1>
+            </div>
+
+            <div class="team-member-card">
+                <div class="team-member-img">
+                    <img src="./team-member-3.png" alt="Sneha Patel" />
+                </div>
+
+                <div class="team-member-info">
+                    <p>Frontend Developer 💻</p>
+                    <h1>Sneha <span>Patel</span></h1>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- TEAM OUTRO SECTION -->
+    <section class="team-outro">
+        <h1>Where Vision Becomes Work</h1>
+    </section>
+
+    <!-- STICKY FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div id="footer-canvas"></div>
+
+            <div class="footer-content">
+                <div class="footer-row">
+                    <div class="footer-col">
+                        <h2>Restoring meaning to the things we build</h2>
+                    </div>
+                    <div class="footer-col">
+                        <div class="footer-sub-col">
+                            <h3>Work resumes</h3>
+                            <h3>2026</h3>
+                        </div>
+                        <div class="footer-sub-col">
+                            <a href="#">Write to me</a>
+                            <a href="#">Professional orbit</a>
+                            <a href="#">Loose thoughts</a>
+                            <a href="#">Long form</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-row">
+                    <p>Portfolio 2026</p>
+                    <p>Built by Anshuman</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIBRARIES -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+    <script src="script.js"></script>
+    <script src="physics.js"></script>
+    <script src="team.js"></script>
+    <script type="module" src="footer.js"></script>
+</body>
+</html>

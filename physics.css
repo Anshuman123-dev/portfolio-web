@@ -1,0 +1,124 @@
+/* ================= PHYSICS SECTION ================= */
+
+.physics-footer {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    padding: 2rem;
+    overflow: hidden;
+    background-color: #0f0f0f;
+    color: #ffffff;
+}
+
+/* Footer Content */
+.physics-footer .footer-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+    z-index: 0;
+    /* Behind the objects */
+}
+
+.physics-footer .footer-content * {
+    pointer-events: none;
+    /* Text shouldn't block dragging */
+}
+
+.physics-footer .footer-content h1 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 700;
+    text-align: center;
+    width: 60%;
+    max-width: 700px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Object Container */
+.physics-footer .object-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    pointer-events: all;
+}
+
+/* Physics Objects (Skills Pills) */
+.physics-footer .object {
+    position: absolute;
+    width: max-content;
+    font-family: "Inter", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    padding: 0.875rem 1.75rem;
+    border-radius: 10rem;
+    cursor: grab;
+    user-select: none;
+    pointer-events: all;
+    z-index: 10;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.3);
+    transition: box-shadow 0.2s ease;
+}
+
+.physics-footer .object:hover {
+    box-shadow: 0 8px 30px rgba(102, 126, 234, 0.5);
+    cursor: pointer;
+}
+
+.physics-footer .object:active {
+    cursor: grabbing;
+}
+
+/* Variation styles for objects */
+.physics-footer .object:nth-child(odd) {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    box-shadow: 0 4px 20px rgba(240, 147, 251, 0.3);
+}
+
+.physics-footer .object:nth-child(odd):hover {
+    box-shadow: 0 8px 30px rgba(240, 147, 251, 0.5);
+}
+
+.physics-footer .object:nth-child(3n) {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    box-shadow: 0 4px 20px rgba(79, 172, 254, 0.3);
+}
+
+.physics-footer .object:nth-child(3n):hover {
+    box-shadow: 0 8px 30px rgba(79, 172, 254, 0.5);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1000px) {
+    .physics-footer .footer-content h1 {
+        width: 90%;
+    }
+
+    .physics-footer .object {
+        font-size: 0.9rem;
+        padding: 0.75rem 1.25rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .physics-footer .object {
+        font-size: 0.8rem;
+        padding: 0.6rem 1rem;
+    }
+}
